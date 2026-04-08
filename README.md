@@ -85,4 +85,16 @@ This project provided hands-on experience in:
 
 ---
 
-## 🔗 Repository Structure
+
+---
+
+## 👨‍💻 Author
+
+**ANIKA TALAVADEKAR**  
+Cyber Security Intern  
+
+---
+
+## 📢 Note
+
+This project is created for educational purposes as part of a cyber security internship program.
